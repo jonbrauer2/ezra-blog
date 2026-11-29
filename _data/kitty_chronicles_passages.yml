@@ -1,0 +1,39 @@
+# Scripture used as the basis for Kitty Chronicles stories across both volumes.
+# Keep a separate reference for each passage when one story draws on several.
+used:
+  balaam-and-the-donkey:
+    - "Numbers 22–24"
+  for-such-a-time-as-this:
+    - "Esther 2–9"
+  kindness-campout:
+    - "Matthew 25:31–46"
+    - "Ephesians 4:32"
+  nothing-can-hinder-the-lord:
+    - "1 Samuel 13:19–23"
+    - "1 Samuel 14:1–23"
+  the-day-fire-fell-from-heaven:
+    - "1 Kings 17–18"
+  the-footprints-that-were-too-big:
+    - "Numbers 13–14"
+  the-night-heaven-came-close:
+    - "Luke 2:1–20"
+  the-night-the-wind-obeyed:
+    - "Mark 4:35–41"
+  uncle-jonathans-very-large-problem:
+    - "Judges 6–7"
+  the-night-the-prison-door-opened-by-itself:
+    - "Acts 12:1–19"
+  the-incredible-floating-axe:
+    - "2 Kings 6:1–7"
+  the-army-that-won-without-fighting:
+    - "2 Chronicles 20:1–30"
+  the-jar-that-wouldnt-stop-pouring:
+    - "2 Kings 4:1–7"
+  daniel-and-the-lions-den:
+    - "Daniel 6:1–28"
+  the-day-the-donkey-carried-a-king:
+    - "Luke 19:28–40"
+    - "Matthew 21:1–11"
+    - "John 12:12–15"
+  the-lamp-that-was-still-burning:
+    - "1 Samuel 3:1–21"
