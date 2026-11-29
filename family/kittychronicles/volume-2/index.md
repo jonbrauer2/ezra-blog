@@ -10,25 +10,22 @@ Four new illustrated Bible adventures with Uncle Jonathan, Hadley, Grayson, Colt
 
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/kitty-chronicles.css' | relative_url }}">
+
 {% assign stories = site.kittychronicles | where: "volume", 2 | sort: "order" %}
 {% assign now_seconds = site.time | date: "%s" | plus: 0 %}
 {% assign next_story = nil %}
 
+<div class="kitty-story-grid">
 {% for story in stories %}
   {% assign story_seconds = story.date | date: "%s" | plus: 0 %}
   {% if story_seconds <= now_seconds %}
-<article style="display:flex;gap:1.25em;align-items:flex-start;margin-bottom:2em;">
-  {% if story.image %}<a href="{{ story.url | relative_url }}" style="flex-shrink:0;"><img src="{{ story.image }}" alt="{{ story.title }}" style="width:180px;height:120px;object-fit:cover;border-radius:6px;"></a>{% endif %}
-  <div>
-    <p style="margin:0 0 0.15em;font-size:0.8em;color:#777;text-transform:uppercase;letter-spacing:0.04em;">Story {{ story.order }} &middot; {{ story.date | date: "%B %-d, %Y" }}</p>
-    <h3 style="margin:0 0 0.3em;"><a href="{{ story.url | relative_url }}">{{ story.title }}</a></h3>
-    {% if story.excerpt %}<p style="margin:0;font-size:0.95em;color:#444;">{{ story.excerpt }}</p>{% endif %}
-  </div>
-</article>
+{% include kitty-story-card.html story=story show_date=true %}
   {% elsif next_story == nil %}
     {% assign next_story = story %}
   {% endif %}
 {% endfor %}
+</div>
 
 {% if next_story %}
 <aside style="margin-top:1em;padding:1em 1.15em;border-left:4px solid #6f8f3d;background:#f6f8f1;">

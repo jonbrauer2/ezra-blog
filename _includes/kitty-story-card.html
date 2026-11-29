@@ -1,0 +1,15 @@
+{% assign card_story = include.story %}
+<article class="kitty-story-card">
+  <a class="kitty-story-card__link" href="{{ card_story.url | relative_url }}">
+    {% if card_story.image %}
+    <img class="kitty-story-card__image" src="{{ card_story.image | escape }}" alt="" loading="lazy" decoding="async">
+    {% endif %}
+    <div class="kitty-story-card__body">
+      {% if include.show_date %}
+      <p class="kitty-story-card__meta">Story {{ card_story.order }} &middot; <time datetime="{{ card_story.date | date: '%Y-%m-%d' }}">{{ card_story.date | date: "%B %-d, %Y" }}</time></p>
+      {% endif %}
+      <h2 class="kitty-story-card__title">{{ card_story.title | escape }}</h2>
+      {% if card_story.excerpt %}<p class="kitty-story-card__excerpt">{{ card_story.excerpt }}</p>{% endif %}
+    </div>
+  </a>
+</article>
