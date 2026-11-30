@@ -12,6 +12,10 @@ published: true
 
 ![Hadley, Grayson, and Colton discover a mother cat and her kittens among the tents of the abandoned camp.](/ezra-blog/assets/images/family/kittychronicles/volume-2/the-midnight-mystery-of-the-empty-camp.png)
 
+<audio controls preload="none" src="/ezra-blog/assets/audio/family/kittychronicles/volume-2/the-midnight-mystery-of-the-empty-camp.mp3" style="width:100%;margin:0.5em 0 1em;">Your browser doesn’t support inline audio. <a href="/ezra-blog/assets/audio/family/kittychronicles/volume-2/the-midnight-mystery-of-the-empty-camp.mp3">Download the MP3</a>.</audio>
+
+<small>Read by George. <a href="https://elevenlabs.io/">ElevenLabs</a> text to speech.</small>
+
 *Based on 2 Kings 6:24–7:20.*
 
 ## Chapter 1 — The Thief With Four Feet
