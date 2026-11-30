@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Kitten Who Shouldn't Have Been There"
+title: "Paul and the Storm at Sea"
 date: 2026-11-29 19:08:49 -0500
 image: /ezra-blog/assets/images/family/kittychronicles/volume-2/the-kitten-who-shouldnt-have-been-there.png
 excerpt: "A stowaway kitten, a ship bound for Rome, and a storm that blots out the stars. The Adventures of Paul, episode 1 of 2."
