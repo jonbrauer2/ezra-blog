@@ -12,6 +12,10 @@ published: true
 
 ![At sunset Rebekah pours water into a stone trough as Hadley, Grayson, Colton, and Tumbles watch the camels.](/ezra-blog/assets/images/family/kittychronicles/volume-2/the-well-and-the-ten-thirsty-camels.png)
 
+<audio controls preload="none" src="/ezra-blog/assets/audio/family/kittychronicles/volume-2/the-well-and-the-ten-thirsty-camels.mp3" style="width:100%;margin:0.5em 0 1em;">Your browser doesn’t support inline audio. <a href="/ezra-blog/assets/audio/family/kittychronicles/volume-2/the-well-and-the-ten-thirsty-camels.mp3">Download the MP3</a>.</audio>
+
+<small>Read by George. <a href="https://elevenlabs.io/">ElevenLabs</a> text to speech.</small>
+
 Colton had counted nine camels.
 
 Then one of the rocks stood up.
