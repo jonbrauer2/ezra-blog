@@ -198,4 +198,4 @@ The three children huddled together, waiting for morning. It seemed a very, very
 
 *“Wherefore, sirs, be of good cheer: for I believe God, that it shall be even as it was told me.”* — Acts 27:25, KJV
 
-**Next episode: The Island of Unexpected Surprises**
+**Next episode:** [Paul's Shipwreck and the Mystery of Malta](/ezra-blog/family/kittychronicles/pauls-shipwreck-and-the-mystery-of-malta/)
